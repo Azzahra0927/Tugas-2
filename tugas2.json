@@ -1,0 +1,91 @@
+[
+    {
+    "nama" : "Great jagras",
+    "monsters_size" : "lager",
+    "special" : "fanged wyvern",
+    "elemen" : "no elemen",
+    "Found in" : ["Forest","Desert","Swamp"],
+    "Weakness" : ["Fire","Poison","Sleep","Blast"],
+    "Useful Information" : "Making use of its expanding stomach, it boldly attempts to trap hunters by rolling on top of them.",
+    "Breakable Parts" : ["Head","Forelegs","Stomach"]
+},
+
+{
+    "nama" : "Kulu-Ya-Ku",
+    "monsters_size" : "lager",
+    "special" : "Bird Wyvern",
+    "elemen" : "no elemen",
+    "Found in" : ["Forest","Desert","Swamp"],
+    "Weakness" : ["Water"],
+    "Useful Information" : "There have been reported sightings of this monster utilizing dug-out boulders as a means of offense.",
+    "Breakable Parts" : ["Head","Forelegs"]
+},
+
+{
+    "nama" : "Pukei-Pukei",
+    "monsters_size" : "lager",
+    "special" : "Bird Wyvern",
+    "elemen" : "Poison",
+    "Found in" : ["Forest","Desert","Swamp"],
+    "Weakness" : ["Thunder","Sleep"],
+    "Useful Information" : "This monster assails hunters with its poisonous saliva and extendable tongue.",
+    "Breakable Parts" : ["Head","Back","Left Wing","Right Wing", "Tail (Sever Only)"]
+},
+
+{
+     "nama" : "Coral Pukei-Pukei",
+    "monsters_size" : "lager",
+    "special" : "Bird Wyvern",
+    "elemen" : "Water",
+    "Found in" : ["Forest","Swamp"],
+    "Weakness" : ["Ice","Poison"],
+    "Useful Information" : "This monster attacks by unleashing a barrage of water attacks from long range.",
+    "Breakable Parts" : ["Head","Back","Left Wing","Right Wing", "Tail (Sever Only)"]
+},
+
+{
+    "nama" : "Barroth",
+    "monsters_size" : "lager",
+    "special" : "Bird Wyvern",
+    "elemen" : "Water",
+    "Found in" : ["Desert","Swamp"],
+    "Weakness" : ["Fire","Poison","Poison"],
+    "Useful Information" : "This monster is left open following its headlong rush attack, allowing for its weak forelegs to be targeted, or for it to be toppled by breaking its hind legs.",
+    "Breakable Parts" : ["Head","Back","Left Wing","Right Wing", "Tail (Sever Only)"]
+},
+
+{
+    "nama" : "Great Girros",
+    "monsters_size" : "lager",
+    "special" : "Fanged Wyvern",
+    "elemen" : "Paralysis",
+    "Found in" : ["Forest","Swamp"],
+    "Weakness" : ["Water","Sleep"],
+    "Useful Information" : "Using the paralytic fluid in its fangs, as well as its paralyzing breath, it is adept at immobilizing would-be hunters.",
+    "Breakable Parts" : ["Head","Forelegs", "Tail (Sever Only)"]
+},
+
+{
+    
+    "nama" : "Tobi-Kadachi",
+    "monsters_size" : "lager",
+    "special" : "Fanged Wyvern",
+    "elemen" : "Thunder",
+    "Found in" : ["Forest","Swamp"],
+    "Weakness" : ["Water","Poison"],
+    "Useful Information" : "Deftly moving in all directions, it can stealthily launch unseen attacks from your blind spots.",
+    "Breakable Parts" : ["Head","Back","Forelegs","Tail"]
+},
+
+{
+    
+    "nama" : "Viper Tobi-Kadachi",
+    "monsters_size" : "lager",
+    "special" : "Fanged Wyvern",
+    "elemen" :["Poison","Paralysis"],
+    "Found in" : "Tundra",
+    "Weakness" : "Thunder",
+    "Useful Information" : "A formidable monster that employs two status ailments: paralysis and poison. Being bitten by it may inflict paralysis, while its tail attack can inflict poison.",
+    "Breakable Parts" : ["Head","Back","Forelegs","Tail"]
+}
+]
